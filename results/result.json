@@ -1,0 +1,17 @@
+{
+ "name": "wslb_implyloss",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above majority vote",
+ "metric": "test accuracy (binary)",
+ "value": 0.8017,
+ "chance": 0.7272,
+ "first10_loss": 0.35202,
+ "last10_loss": 0.00037,
+ "gpu_h": 0.001,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 07:34",
+ "notes": "ImpLyLoss (Awasthi et al. 2020): classifier f and rule network g_j(x) (does rule j's label hold for x); labelled dev crops: CE on f + BCE on g for the rules that fire; unlabelled: implication loss -log(1 - g_j(x) (1 - P_f(l_j | x))) over fired rules (weight 1); 7333 unlabelled / 1851 test crops; given LFs: coverage 0.47, accuracies 0.44-0.81; feature model on the PCA features, dev crops used as the labelled set; seed 777"
+}
